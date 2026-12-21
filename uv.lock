@@ -1033,7 +1033,7 @@ wheels = [
 
 [[package]]
 name = "rec-webapp-bff"
-version = "1.18.0"
+version = "1.18.1"
 source = { editable = "." }
 dependencies = [
     { name = "alembic" },

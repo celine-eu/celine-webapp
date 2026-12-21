@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v1.18.1 (2026-12-21)
+
+### Bug Fixes
+
+- **deps**: Drop unused python-jose
+  ([`881f6e5`](https://github.com/celine-eu/celine-webapp/commit/881f6e54e1054e78a208961e7ffa96e10ed60b8e))
+
+
 ## v1.18.0 (2026-11-06)
 
 ### Features
