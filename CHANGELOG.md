@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v1.18.2 (2026-12-22)
+
+### Bug Fixes
+
+- **deps**: Anyio and certifi to their CVE-fixed releases
+  ([`4f5a6e9`](https://github.com/celine-eu/celine-webapp/commit/4f5a6e94f6d4f5de47a16e9d7dc09cdb4f9ca54f))
+
+
 ## v1.18.1 (2026-12-21)
 
 ### Bug Fixes
